@@ -4,6 +4,8 @@
 
 A Brazilian dev making **small, free, ad-free apps**, slowly and calmly, like a capybara in a hot spring.
 
+🌐 **[lazy-capivara.netlify.app](https://lazy-capivara.netlify.app)**
+
 **Apps**
 - 🎸 **[Jambook](https://jambook-app.netlify.app)**: a clean chord reader for guitar players, with auto-scroll, transposition, setlists and 9 languages. ([code](https://github.com/lazy-capivara/jambook))
 
