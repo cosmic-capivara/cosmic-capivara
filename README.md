@@ -1,6 +1,6 @@
-<p align="center"><img src="https://raw.githubusercontent.com/lazy-capivara/lazy-capivara/main/banner.png" alt="Lazy Capivara banner" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lazy-capivara/lazy-capivara/main/banner.png" alt="Cosmic Capivara banner" width="100%"></p>
 
-### Hi, I'm Lazy Capivara 🦫
+### Hi, I'm Cosmic Capivara 🦫
 
 A Brazilian dev making **small, free, ad-free apps**, slowly and calmly, like a capybara in a hot spring.
 
